@@ -43,6 +43,7 @@ var _net_diff: int = 0
 
 
 func _ready() -> void:
+    call_deferred("_setup_mobile_touch_hud")
     _data = DataLoaderScript.new()
     _data.load_all()
     _phases_visual = GC.get_stellar_phases()
@@ -122,6 +123,10 @@ func _process(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+    # MOBILE_TOUCH_GUARD
+    if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+        if event.device == InputEvent.DEVICE_ID_EMULATION or OS.has_feature("ios") or OS.has_feature("android"):
+            return
     if event is InputEventMouseButton:
         var mb: InputEventMouseButton = event as InputEventMouseButton
         if mb.pressed and mb.button_index == MOUSE_BUTTON_RIGHT:
@@ -265,3 +270,11 @@ func _setup_hud() -> void:
     _minimap.setup(_arena)
     _minimap.map_clicked.connect(func(p: Vector3) -> void: _overview_mode = false; _follow_hero = false; _cam_goal_target = p)
     mm_root.add_child(_minimap)
+
+
+func _setup_mobile_touch_hud() -> void:
+    if get_node_or_null("MobileTouchHud") != null:
+        return
+    var touch_hud: MobileTouchHud = MobileTouchHud.new()
+    touch_hud.name = "MobileTouchHud"
+    add_child(touch_hud)
