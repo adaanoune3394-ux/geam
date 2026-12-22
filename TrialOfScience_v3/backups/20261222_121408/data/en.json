@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "locale": "en",
+    "dir": "ltr",
+    "rtl_ready": true,
+    "schema_version": 1
+  },
+  "app": {
+    "title": "Trial of Science",
+    "subtitle": "Dark Cosmic Neon Arena - Milestone 1"
+  },
+  "hud": {
+    "arena_badge": "4v4 Diamond 3-Lane Preview",
+    "fps_prefix": "FPS",
+    "phase_prefix": "Cycle",
+    "paused_tag": "PAUSED",
+    "live_tag": "LIVE",
+    "team_alpha": "Alpha Lab (Cyan)",
+    "team_omega": "Omega Lab (Magenta)",
+    "electrons_label": "Electrons Active",
+    "towers_label": "Structures",
+    "controls_hint": "WASD/Arrows Pan | RMB/Q/E Orbit | Wheel Zoom | 1-3 Phase | Space Pause | R Reset | H HUD | F11 Fullscreen"
+  },
+  "phases": [
+    {
+      "id": "nebula",
+      "name": "Nebula Ignition",
+      "short": "Balanced cosmic equilibrium"
+    },
+    {
+      "id": "solar_flare",
+      "name": "Solar Flare",
+      "short": "High-energy thermal surge"
+    },
+    {
+      "id": "pulsar",
+      "name": "Pulsar Resonance",
+      "short": "Peak ultraviolet overdrive"
+    }
+  ],
+  "roles": {
+    "solid": "Solid",
+    "liquid": "Liquid",
+    "gas": "Gas",
+    "plasma": "Plasma"
+  },
+  "structures": {
+    "capacitor": "Capacitor Tower (2?)",
+    "accelerator": "Accelerator Tower (2?)",
+    "containment": "Containment Tower (3?)",
+    "reactor": "Reactor Core (5?)",
+    "fallout_cloud": "Team-Isolated Fallout Cloud"
+  },
+  "bosses": {
+    "catalytic_prism": "Catalytic Prism (Mid Boss 3x)",
+    "singularity_collider": "Singularity Collider (End Boss)",
+    "myth_camp": "Debunked Myth Camp + Proof Card"
+  },
+  "rules_preview": {
+    "electron_cap_note": "3 tiered electrons per lane per team (18 max), evolve T1->T10 every 1:30",
+    "net_diff_note": "Net Diff cancels win-trading; loser keeps positive Net Diff",
+    "unlock_note": "118 Elements | Unlock Cost = 2x Atomic Mass | Spin/Badges/Match ? Drops (No P2W)",
+    "balance_flag_note": "Values marked ? remain editable until @DESIGN locks final math"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "DESIGN_V1_LOCKED",
+    "ethics_note": "Debunked science myths and non-religious folklore ONLY."
+  },
+  "property_schema": [
+    "thermal", "conductive", "reactive", "volatile",
+    "corrosive", "magnetic", "radioactive", "catalytic"
+  ],
+  "stellar_cycles": [
+    {
+      "id": "nebula",
+      "name_en": "Nebula Ignition",
+      "name_ar": "اشتعال السديم",
+      "duration_sec": 90,
+      "bond_stage": "stable_shield",
+      "buff_roles": ["liquid", "gas"],
+      "reaction_bonus": ["cryo_shatter", "noble_shield"]
+    },
+    {
+      "id": "solar_flare",
+      "name_en": "Solar Flare",
+      "name_ar": "التوهج الشمسي",
+      "duration_sec": 90,
+      "bond_stage": "exothermic_surge",
+      "buff_roles": ["plasma", "solid"],
+      "reaction_bonus": ["exothermic_blast", "vapor_veil"]
+    },
+    {
+      "id": "pulsar",
+      "name_en": "Pulsar Resonance",
+      "name_ar": "رنين النجم النابض",
+      "duration_sec": 90,
+      "bond_stage": "overdrive_link",
+      "buff_roles": ["plasma", "gas"],
+      "reaction_bonus": ["gauss_pull", "radiation_bloom", "sublime_rupture"]
+    }
+  ],
+  "covalent_bond_evolutions": [
+    { "stage": 1, "trigger": "match_start", "en": "Dormant Pair", "ar": "زوج مستقر", "effect": "Baseline lane link" },
+    { "stage": 2, "trigger": "prism_kill_1", "en": "Charged Bridge", "ar": "جسر مشحون", "effect": "+10% reaction resonance" },
+    { "stage": 3, "trigger": "prism_kill_2", "en": "Double Bond", "ar": "رابطة مزدوجة", "effect": "+15% team energy regen" },
+    { "stage": 4, "trigger": "prism_kill_3", "en": "Triple Catalyst", "ar": "حفّاز ثلاثي", "effect": "Enhanced Ult synergy & shield pulse" }
+  ],
+  "reaction_rules": [
+    {"id":"exothermic_blast","a":"reactive","b":"thermal","en":"Exothermic Blast","ar":"انفجار طارد للحرارة","effect":"aoe_burst_knockback"},
+    {"id":"arc_overload","a":"conductive","b":"thermal","en":"Arc Overload","ar":"حمل كهربائي زائد","effect":"chain_lightning"},
+    {"id":"cryo_shatter","a":"liquid","b":"low_thermal","en":"Cryo Shatter","ar":"تحطيم التبريد","effect":"root_then_shatter"},
+    {"id":"acidic_etch","a":"corrosive","b":"liquid","en":"Acidic Etch","ar":"نحت حمضي","effect":"armor_shred_pool"},
+    {"id":"oxide_flash","a":"reactive","b":"volatile","en":"Oxide Flash","ar":"وميض الأكسدة","effect":"blind_reveal_baffles"},
+    {"id":"gauss_pull","a":"magnetic","b":"conductive","en":"Gauss Pull","ar":"سحب غاوس","effect":"pull_interrupt"},
+    {"id":"radiation_bloom","a":"radioactive","b":"volatile","en":"Radiation Bloom","ar":"إزهار الإشعاع","effect":"geiger_slow_mark"},
+    {"id":"catalyst_echo","a":"catalytic","b":"any_reaction","en":"Catalyst Echo","ar":"صدى الحفّاز","effect":"amplify_refund_energy"},
+    {"id":"noble_shield","a":"inert_gas","b":"magnetic","en":"Noble Shield","ar":"درع الغاز النبيل","effect":"ally_barrier"},
+    {"id":"heavy_fission","a":"radioactive","b":"reactive","en":"Heavy Fission","ar":"انشطار ثقيل","effect":"delayed_emp_burst"},
+    {"id":"vapor_veil","a":"liquid","b":"thermal","en":"Vapor Veil","ar":"حجاب البخار","effect":"vision_obscure_speed"},
+    {"id":"sublime_rupture","a":"solid","b":"volatile","en":"Sublime Rupture","ar":"تصدّع التسامي","effect":"partial_shield_pierce"}
+  ],
+  "myth_camps": [
+    {
+      "id": "phlogiston",
+      "en": "Phlogiston Ember",
+      "ar": "شبح الفلوجستون",
+      "proof_en": "Lavoisier proved combustion binds oxygen and increases mass rather than releasing hidden fire fluid.",
+      "proof_ar": "أثبت لافوازييه أن الاحتراق يتحد مع الأكسجين وتزداد الكتلة ولا يخرج سائل نار خفي."
+    },
+    {
+      "id": "miasma",
+      "en": "Miasma Fog",
+      "ar": "غيمة الهواء الفاسد",
+      "proof_en": "Germ theory showed microbes and vectors such as mosquitoes cause disease, not bad swamp air.",
+      "proof_ar": "أثبتت نظرية الجراثيم أن الميكروبات والناقلات كالبعوض تسبب المرض لا أبخرة المستنقعات."
+    },
+    {
+      "id": "spontaneous_gen",
+      "en": "Spontaneous Spawn",
+      "ar": "كائن التوالد التلقائي",
+      "proof_en": "Redi and Pasteur proved living organisms come only from existing life, not rotting meat.",
+      "proof_ar": "أثبت ريدي وباستور أن الكائنات الحية لا تظهر عشوائياً من اللحم الفاسد."
+    },
+    {
+      "id": "aether",
+      "en": "Luminiferous Aether",
+      "ar": "هالة الأثير الضوئي",
+      "proof_en": "Experiments and relativity demonstrated that light travels through vacuum without needing a physical medium.",
+      "proof_ar": "أثبتت التجارب والنسبية أن الضوء ينتقل في الفراغ دون الحاجة لوسط مادي."
+    },
+    {
+      "id": "caloric",
+      "en": "Caloric Fluid",
+      "ar": "سائل السعرات الحرارية",
+      "proof_en": "Thermodynamics proved heat is energy transfer from motion, not a weightless invisible liquid.",
+      "proof_ar": "أثبتت الديناميكا الحرارية أن الحرارة انتقال طاقة حركية وليست سائلاً غير مرئي."
+    },
+    {
+      "id": "lead_gold_alchemy",
+      "en": "Lead-to-Gold Alchemist",
+      "ar": "صانع ذهب الرصاص",
+      "proof_en": "Chemical boiling rearranges electrons only; turning lead into gold requires nuclear transmutation.",
+      "proof_ar": "التفاعلات الكيميائية تعيد ترتيب الإلكترونات فقط؛ تحويل الرصاص إلى ذهب يتطلب تفاعلاً نووياً."
+    }
+  ],
+  "bosses": {
+    "mid_boss": {
+      "id": "catalytic_prism",
+      "en": "Catalytic Prism",
+      "ar": "المنشور الحفّاز",
+      "spawns_per_match": 3,
+      "reward": "Evolves team Living Covalent Bond and triggers Catalyst Echo buff"
+    },
+    "end_boss": {
+      "id": "singularity_collider",
+      "en": "Singularity Collider",
+      "ar": "مصادم التفرد",
+      "mechanics": ["supernova_push", "fallout_cloud_neutralize", "tower_emp"],
+      "description_ar": "يدفع اللاعبين بموجة سوبرنوفا، ويحيّد سحابة الغبار المعزولة، ويعطل الأبراج كهربائياً."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "DESIGN_V1_LOCKED_EDITABLE",
+    "note": "Original ? balance placeholders resolved cleanly. Tune here without touching code."
+  },
+  "match": {
+    "team_size": 4,
+    "lanes": 3,
+    "roles": ["solid", "liquid", "gas", "plasma"],
+    "cultural_avatars_equal_stats": true,
+    "pay_to_win": false
+  },
+  "structures": {
+    "per_team": {
+      "capacitor": { "count": 3, "score_value": 2, "original_flag": "2?" },
+      "accelerator": { "count": 3, "score_value": 2, "original_flag": "2?" },
+      "containment": { "count": 3, "score_value": 3, "original_flag": "3?" },
+      "total_towers": 9,
+      "total_tower_score": 21,
+      "tower_original_flag": "9 (21?)",
+      "reactor": { "count": 1, "score_value": 5, "guaranteed_winner": true, "original_flag": "5?" }
+    }
+  },
+  "scoring": {
+    "mode": "net_diff",
+    "cancels_win_trading": true,
+    "loser_keeps_positive_net_diff": true,
+    "formula": "team_score - enemy_score"
+  },
+  "fallout_cloud": {
+    "strict_team_isolation": true,
+    "buffs_own_team_only": true,
+    "max_buffed_electrons_per_lane": 3,
+    "hp_bonus_pct": 12.0,
+    "atk_bonus_pct": 10.0,
+    "neutralized_by_end_boss": true
+  },
+  "electrons": {
+    "per_lane_per_team": 3,
+    "max_total_in_match": 18,
+    "evolve_interval_seconds": 90.0,
+    "min_tier": 1,
+    "max_tier": 10,
+    "hp_growth_per_tier_pct": 16.0,
+    "atk_growth_per_tier_pct": 14.0,
+    "scale_growth_per_tier_pct": 3.5
+  },
+  "economy": {
+    "currencies": ["exp", "gold_lab_gear", "energy"],
+    "energy_cap": 100,
+    "energy_regen_per_sec": 8.0,
+    "loadout_slots": {
+      "basic": 1,
+      "skill_1": 1,
+      "skill_2": 1,
+      "ult": 1,
+      "switch_tray_min": 20,
+      "switch_tray_max": 21
+    }
+  },
+  "progression": {
+    "total_elements": 118,
+    "unlock_cost_formula": "2 * atomic_mass",
+    "unlock_sources_no_p2w": ["spin", "badges", "match_question_drops"],
+    "match_question_drop_chance": 0.25,
+    "element_tier_min": 1,
+    "element_tier_max": 10,
+    "tier_stat_mult_per_step": 0.06,
+    "radioactive_legend_geiger_cue": true
+  }
+}

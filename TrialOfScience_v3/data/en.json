@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "locale": "en",
+    "dir": "ltr",
+    "rtl_ready": true,
+    "schema_version": 2
+  },
+  "hud": {
+    "fps_suffix": "FPS",
+    "follow_on": "LOCK",
+    "follow_off": "FREE",
+    "overview_tag": "MAP",
+    "hint": "RMB Move | WASD Walk | Y Lock | V Map | Wheel Zoom | 1-3 Cycle | Space Pause | H HUD"
+  },
+  "phases": [
+    { "id": "nebula", "name": "Nebula" },
+    { "id": "solar_flare", "name": "Solar Flare" },
+    { "id": "pulsar", "name": "Pulsar" }
+  ],
+  "roles": {
+    "solid": "Solid",
+    "liquid": "Liquid",
+    "gas": "Gas",
+    "plasma": "Plasma"
+  },
+  "structures": {
+    "capacitor": "Capacitor (2?)",
+    "accelerator": "Accelerator (2?)",
+    "containment": "Containment (3?)",
+    "reactor": "Reactor (5?)"
+  }
+}
